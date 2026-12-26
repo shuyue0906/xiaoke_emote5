@@ -4,7 +4,6 @@
 |---|---|
 | bandaid-owie.gif | 头贴创可贴，泪汪汪喊疼 |
 | confused-question-marks.gif | 满头问号越冒越多，一脸懵 |
-| crash-error-popup.gif | 脑子转圈后弹窗死机，系统崩了 |
 | dizzy-swirl-eyes.gif | 蚊香眼晕乎乎地摇晃 |
 | fan-cover-smirk.gif | 摇折扇半遮脸，一脸得意 |
 | film-camcorder.gif | 举着摄像机抓拍，闪光一亮 |
